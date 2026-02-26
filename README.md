@@ -118,7 +118,7 @@ This system demonstrates data entry procedures for Harbor Health Clinics followi
 - Client-side validation
 - State management with React hooks
 
-**Chapter 15 Principles Applied:**
+** Principles Applied:**
 
 | Principle | Implementation | Location |
 |-----------|---------------|----------|
