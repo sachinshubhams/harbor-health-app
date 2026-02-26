@@ -168,13 +168,13 @@ See separate document "Harbor_Health_User_Guidelines.pdf" for:
 3. Step 4 - Allergies with suggestions
 4. Success screen with patient summary
 
-## Chapter 15 Learning Outcomes Demonstrated
+## Learning Outcomes Demonstrated
 
-- **LO1**: Understanding of data entry field design and validation
-- **LO2**: Implementation of user feedback mechanisms
-- **LO3**: Application of sequential workflow design
-- **LO4**: Use of automation (auto-fill, predictive text)
-- **LO5**: Creation of user training materials and guidelines
+- **1**: Understanding of data entry field design and validation
+- **2**: Implementation of user feedback mechanisms
+- **3**: Application of sequential workflow design
+- **4**: Use of automation (auto-fill, predictive text)
+- **5**: Creation of user training materials and guidelines
 
 ## Future Enhancements
 
